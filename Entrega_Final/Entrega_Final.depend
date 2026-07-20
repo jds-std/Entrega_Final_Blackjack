@@ -1,0 +1,55 @@
+# depslib dependency file v1.0
+1784575470 source:e:\proyectos c++\entregafinalblackjack\entrega_final\main.cpp
+	"JuegoBlackjack.h"
+
+1784575130 e:\proyectos c++\entregafinalblackjack\entrega_final\include\juegoblackjack.h
+	"Jugador.h"
+	"Crupier.h"
+
+1784575014 e:\proyectos c++\entregafinalblackjack\entrega_final\include\jugador.h
+	"Participante.h"
+
+1784574976 e:\proyectos c++\entregafinalblackjack\entrega_final\include\participante.h
+	"Mano.h"
+
+1784574772 e:\proyectos c++\entregafinalblackjack\entrega_final\include\mano.h
+	<vector>
+	<iostream>
+	"Carta.h"
+
+1784574818 e:\proyectos c++\entregafinalblackjack\entrega_final\include\carta.h
+	<string>
+
+1784575088 e:\proyectos c++\entregafinalblackjack\entrega_final\include\crupier.h
+	"Participante.h"
+	"Mazo.h"
+
+1784574908 e:\proyectos c++\entregafinalblackjack\entrega_final\include\mazo.h
+	<vector>
+	<algorithm>
+	<random>
+	<ctime>
+	"Carta.h"
+
+1784574732 source:e:\proyectos c++\entregafinalblackjack\entrega_final\src\carta.cpp
+	"Carta.h"
+
+1784575106 source:e:\proyectos c++\entregafinalblackjack\entrega_final\src\crupier.cpp
+	"Crupier.h"
+
+1784575190 source:e:\proyectos c++\entregafinalblackjack\entrega_final\src\juegoblackjack.cpp
+	"JuegoBlackjack.h"
+	<iostream>
+
+1784575026 source:e:\proyectos c++\entregafinalblackjack\entrega_final\src\jugador.cpp
+	"Jugador.h"
+
+1784574800 source:e:\proyectos c++\entregafinalblackjack\entrega_final\src\mano.cpp
+	"Mano.h"
+
+1784574922 source:e:\proyectos c++\entregafinalblackjack\entrega_final\src\mazo.cpp
+	"Mazo.h"
+
+1784574988 source:e:\proyectos c++\entregafinalblackjack\entrega_final\src\participante.cpp
+	"Participante.h"
+
